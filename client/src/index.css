@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#F9F8F6] text-[#1A1A1A] dark:bg-[#141210] dark:text-[#F5F2EE] antialiased font-sans min-h-screen selection:bg-[#A66A46] selection:text-white transition-colors duration-200;
+  }
+}
+
+.card-surface {
+  @apply bg-white dark:bg-[#1E1B18] border border-[#E6E2DC] dark:border-[#2F2A25] shadow-sm rounded-xl;
+}
+
+.gradient-brand {
+  @apply bg-gradient-to-r from-[#2D221C] via-[#6B442E] to-[#A66A46];
+}
+
+.gradient-accent {
+  @apply bg-gradient-to-r from-[#A66A46] to-[#F47C20];
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f4f3f1;
+}
+.dark ::-webkit-scrollbar-track {
+  background: #1a1714;
+}
+::-webkit-scrollbar-thumb {
+  background: #d6c5b8;
+  border-radius: 9999px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #4b3b30;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a66a46;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+}
+
+/* Cohesive warm-minimalist dark-mode & terracotta fallbacks for sub-views */
+:where(.dark) :where(.bg-white) {
+  background-color: #1e1b18;
+}
+:where(.dark) :where(.bg-slate-50),
+:where(.dark) :where(.bg-slate-50\/50),
+:where(.dark) :where(.bg-slate-50\/40),
+:where(.dark) :where(.bg-slate-50\/60) {
+  background-color: #181512;
+}
+:where(.dark) :where(.bg-slate-100) {
+  background-color: #26221e;
+}
+:where(.dark) :where(.border-slate-200),
+:where(.dark) :where(.border-slate-200\/80),
+:where(.dark) :where(.border-slate-100) {
+  border-color: #2f2a25;
+}
+:where(.dark) :where(.text-slate-900),
+:where(.dark) :where(.text-slate-800) {
+  color: #f5f2ee;
+}
+:where(.dark) :where(.text-slate-700),
+:where(.dark) :where(.text-slate-600) {
+  color: #c5beb5;
+}
+:where(.dark) :where(.text-slate-500),
+:where(.dark) :where(.text-slate-400) {
+  color: #968e84;
+}
+:where(.dark) :where(.bg-indigo-50),
+:where(.dark) :where(.bg-indigo-50\/70),
+:where(.dark) :where(.bg-purple-50) {
+  background-color: #2c211b;
+}
+:where(.dark) :where(.text-indigo-700),
+:where(.dark) :where(.text-indigo-800),
+:where(.dark) :where(.text-indigo-900),
+:where(.dark) :where(.text-purple-700) {
+  color: #df9f78;
+}
+:where(.text-indigo-700) {
+  color: #a66a46;
+}
+:where(.bg-indigo-700) {
+  background-color: #a66a46;
+}
+:where(.bg-indigo-50) {
+  background-color: #fbf5f1;
+}
